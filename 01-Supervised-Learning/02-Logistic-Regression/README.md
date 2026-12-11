@@ -47,12 +47,13 @@ The model was evaluated using Accuracy, Confusion Matrix, Precision, Recall, and
 **Accuracy:** 93.25%
 
 ### Confusion Matrix
-
+```
     Metric          |     Value
 True Negative (TN)  |      6382
 False Positive (FP) |      117
 False Negative (FN) |      363
 True Positive (TP)  |      248
+```
 
 ### Classification Report
 
