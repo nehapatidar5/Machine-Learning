@@ -56,10 +56,11 @@ True Positive (TP)  |      248
 ```
 
 ### Classification Report
-
+```
 Class  | Precision | Recall | F1-Score
 0 (No) |    0.95   | 0.98   | 0.96
 1 (Yes)|    0.68   | 0.41   | 0.51
+```
 
 ### Technologies Used
 
